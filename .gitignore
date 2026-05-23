@@ -1,0 +1,26 @@
+# OS / editor clutter
+.DS_Store
+.vscode/
+
+# Python cache / virtual envs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data, artifacts, and large generated files
+data/
+outputs/
+TB_Detection_Project.zip
+*.pt
+*.pth
+*.onnx
+
+# Keep Streamlit config, but ignore any secrets if added later
+.streamlit/secrets.toml
